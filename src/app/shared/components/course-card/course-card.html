@@ -1,0 +1,14 @@
+<div class="card">
+  <h3>{{ course.title }}</h3>
+  <p>Credits: {{ course.credits }}</p>
+  <p>Prerequisite: {{ course.prerequisite }}</p>
+  <p>Time: {{ course.time }}</p>
+
+  <button *ngIf="!isRegistered()" (click)="register()">
+    Register
+  </button>
+
+  <button *ngIf="isRegistered()" (click)="drop()">
+    Drop
+  </button>
+</div>
